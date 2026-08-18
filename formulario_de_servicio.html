@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>TecnoSoluciones S.A. de C.V.</h1>
+    <br>
+    <h4>Formulario de solicitud de servicio</h4>
+    <form action="">
+        <fieldset>
+            <legend>Datos del cliente</legend>
+            <label for="">Nombre completo:</label>
+            <input type="text">
+            <br>
+            <br>
+            <label for="">DUI:</label>
+            <input type="text" placeholder="00000000-0" minlength="9">
+            <br>
+            <br>
+            <label for="">teléfono</label>
+            <input type="text" placeholder="7000-0000" maxlength="8">
+            <br>
+            <br>
+            <label for="">Correo electrónico</label>
+            <input type="email">
+            <br>
+            <br>
+            <label for="">Direccion:</label>
+            <br>
+            <textarea name="" maxlength="30"></textarea>
+        </fieldset>
+        <fieldset>
+            <legend>Informacion de servicio</legend>
+            <label for="">servicio solicitado</label>
+            <select>
+                <optgroup>
+                    <option>Soporte técnico</option>
+                    <option>mantenimiento preventivo</option>
+                    <option >Desarollo wed</option>
+                    <option >Instalacion de redes</option>
+                    <option> Ventas de equipos</option>
+                </optgroup>
+             </select>
+             <br>
+             <br>
+             Fecha requerida:
+             <input type="date">
+             <br>
+            <label for="">Prioridad:</label>
+            <br>
+            <input type="radio" name="Normal">Normal
+        
+            <input type="radio" name="Alta" id="">Alta
+        
+            <input type="radio">Urgente
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Información Adicional</legend>
+            <label for="">Servicios adicionales</label>
+            <br>
+            <input type="checkbox" name="Servicio" id="">Garantia extendida
+            <br>
+            <input type="checkbox" name="servicio" id="">Instalación
+            <br>
+            <input type="checkbox" name="servicio" id="">Capacitación
+            <br>
+            <br>
+            <label for="">Descripción del problema o solicitud:</label>
+            <br>
+            <textarea name="" maxlength="40"></textarea>
+        
+        </fieldset>
+        <fieldset>
+            <legend>Confirmación</legend>
+            <input type="checkbox" name="" id="">Confirmo que la información es correcta y autorizo el tratamiento de mis datos.
+
+        </fieldset>
+<input type="button" value="enviar solicitud"> 
+<input type="reset" value="Limpiar formulario">
+    </form>
+</body>
+</html>
